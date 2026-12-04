@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ministry - Tent City Church of Christ</title>
+  <meta name="description" content="Ministry information, leadership, activities, announcements, events and photos.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/images/logo.png">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/site.js" defer></script>
+</head>
+<body data-page="ministry">
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/images/logo.png" alt="" width="40" height="40">
+        <span>Tent City Church of Christ</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="/" data-i18n="nav.home">Home</a></li>
+          <li><a href="/#about" data-i18n="nav.about">About</a></li>
+          <li><a href="/sermons" data-i18n="nav.sermons">Sermons</a></li>
+          <li><a href="/notices" data-i18n="nav.notices">Notice Board</a></li>
+          <li><a href="/events" data-i18n="events.title">Upcoming Events</a></li>
+          <li><a href="/#ministries" data-i18n="nav.ministries">Ministries</a></li>
+          <li><a href="/prayer" data-i18n="nav.prayer">Prayer</a></li>
+          <li><a href="/#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="tool-btn" id="lang-toggle" type="button" aria-label="Change language">Tok Pisin</button>
+        <button class="tool-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+          <span id="theme-icon" aria-hidden="true">&#9790;</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Menu</span>
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="urgent-banner" id="urgent-banner" role="alert" hidden>
+    <div class="container urgent-inner">
+      <strong class="urgent-tag" data-i18n="banner.urgent">URGENT</strong>
+      <a id="urgent-link" href="/notices"></a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 id="ministry-title"></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container ministry-detail">
+        <h2>Information</h2>
+        <p class="body-text" id="ministry-summary"></p>
+        <h2>Leadership</h2>
+        <p class="body-text" id="ministry-leadership"></p>
+        <h2>Activities</h2>
+        <p class="body-text" id="ministry-activities"></p>
+        <h2>Meetings</h2>
+        <p class="body-text" id="ministry-meeting"></p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2 class="section-title">Announcements</h2>
+        <div class="cards" id="ministry-feed"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="events.title">Upcoming Events</h2>
+        <div class="cards" id="ministry-events"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="gallery.title">Photo Gallery</h2>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Tent City Church of Christ. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <p><a href="/panel/sign-in.html" data-i18n="footer.admin">Admin Login</a></p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>&#8593;</button>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo">&times;</button>
+    <div class="lightbox-panel">
+      <img id="lightbox-img" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <div id="lightbox-engage"></div>
+    </div>
+  </div>
+
+</body>
+</html>

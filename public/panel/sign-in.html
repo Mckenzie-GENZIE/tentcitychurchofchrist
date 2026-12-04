@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Sign In</title>
+  <link rel="stylesheet" href="/panel/panel.css">
+  <script src="/panel/sign-in.js" defer></script>
+</head>
+<body class="signin">
+  <main class="signin-box">
+    <h1>Admin Sign In</h1>
+    <p class="hint">For church administrators only.</p>
+
+    <div id="signin-error" class="message error" role="alert" hidden></div>
+
+    <form id="login-form" class="form" method="post" action="/panel/sign-in.html" autocomplete="on">
+      <label>Username
+        <input type="text" id="username" name="username" autocomplete="username" maxlength="50" required autofocus>
+      </label>
+      <label>Password
+        <input type="password" id="password" name="password" autocomplete="current-password" maxlength="200" required>
+      </label>
+      <button type="submit" id="login-button" class="btn btn-primary btn-block">Sign in</button>
+    </form>
+
+    <p class="back-link"><a href="/">&larr; Back to the church website</a></p>
+  </main>
+</body>
+</html>
